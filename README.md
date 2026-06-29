@@ -30,5 +30,4 @@ Google Sheets — SUMIFS, Data Validation,
 Scorecard Charts, KPI Dashboard Design
 
 ## Dashboard Preview
-![Debt Free Tracker](Debt free dashboard.png…]()
-dashboard.png)
+![Debt Free Tracker](Debt free dashboard.png)
